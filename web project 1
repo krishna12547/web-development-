@@ -1,0 +1,306 @@
+DOCTYPE html>
+<html>
+<head>
+<title>Sasurie College - Class Time Table</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#dbeafe,#fce7f3);
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #888;
+}
+
+header {
+    text-align: center;
+    background: linear-gradient(90deg,#172554,#2563eb);
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+header h1 {
+    font-size: 27px;
+}
+
+.details {
+    text-align: center;
+    color: #172554;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+h2 {
+    text-align: center;
+    color: #1e3a8a;
+    margin-top: 30px;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 950px;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th, td {
+    border: 3px solid black;
+    padding: 12px 6px;
+    font-weight: bold;
+}
+
+th {
+    background: #172554;
+    color: white;
+}
+
+.day { background: #fbbf24; }
+.os { background: #bfdbfe; }
+.tam { background: #fecdd3; }
+.eng { background: #ddd6fe; }
+.web { background: #bbf7d0; }
+.lin { background: #fde68a; }
+.iot { background: #fed7aa; }
+
+.break {
+    background: #f9a8d4;
+    color: #831843;
+    writing-mode: vertical-rl;
+    padding: 8px;
+}
+
+.vac {
+    background: #c4b5fd;
+    color: #312e81;
+}
+
+.time {
+    display: block;
+    font-size: 11px;
+    margin-top: 5px;
+    font-weight: normal;
+}
+
+.subjects {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.subject {
+    padding: 15px;
+    border: 2px solid black;
+    border-radius: 10px;
+    color: #172554;
+    line-height: 1.5;
+}
+
+.s1 { background: #bfdbfe; }
+.s2 { background: #fecdd3; }
+.s3 { background: #ddd6fe; }
+.s4 { background: #bbf7d0; }
+.s5 { background: #fde68a; }
+.s6 { background: #fed7aa; }
+
+footer {
+    text-align: center;
+    background: #172554;
+    color: white;
+    padding: 15px;
+    margin-top: 25px;
+    border-radius: 10px;
+    line-height: 1.5;
+}
+
+footer p {
+    margin: 8px;
+}
+
+@media(max-width:650px) {
+    .container { padding: 8px; }
+    .subjects { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+    <h1>SASURIE COLLEGE OF ARTS AND SCIENCE</h1>
+    <h2 style="color:white">CLASS TIME TABLE</h2>
+    <p>Academic Year : 2025 - 2028</p>
+</header>
+
+<div class="details">
+    <p>DEPARTMENT : INFORMATION TECHNOLOGY</p>
+    <p>YEAR : II YEAR</p>
+    <p>CLASS : B.Sc INFORMATION TECHNOLOGY</p>
+</div>
+
+<h2>WEEKLY CLASS TIME TABLE</h2>
+
+<div class="table-wrapper">
+<table>
+
+<tr>
+    <th>DAY</th>
+    <th>1 <span class="time">9:00 - 9:45</span></th>
+    <th>2 <span class="time">9:45 - 10:30</span></th>
+    <th>TEA BREAK <span class="time">10:30 - 10:45</span></th>
+    <th>3 <span class="time">10:45 - 11:30</span></th>
+    <th>4 <span class="time">11:30 - 12:15</span></th>
+    <th>LUNCH BREAK <span class="time">12:15 - 1:15</span></th>
+    <th>5 <span class="time">1:15 - 2:00</span></th>
+    <th>POWER NAP <span class="time">2:00 - 2:15</span></th>
+    <th>6 <span class="time">2:15 - 3:00</span></th>
+    <th>BREAK <span class="time">3:00 - 3:15</span></th>
+    <th>7 <span class="time">3:15 - 4:00</span></th>
+</tr>
+
+<tr>
+    <td class="day">MON</td>
+    <td class="os">OS</td>
+    <td class="tam">TAM</td>
+    <td class="break" rowspan="5">TEA BREAK</td>
+    <td class="eng">ENG</td>
+    <td class="web">WEB</td>
+    <td class="break" rowspan="5">LUNCH BREAK</td>
+    <td class="lin">LIN</td>
+    <td class="break" rowspan="5">POWER NAP</td>
+    <td class="iot">IOT</td>
+    <td class="break" rowspan="5">BREAK</td>
+    <td class="vac">VALUE ADDED COURSE</td>
+</tr>
+
+<tr>
+    <td class="day">TUE</td>
+    <td class="tam">TAM</td>
+    <td class="os">OS</td>
+    <td class="eng">ENG</td>
+    <td class="web">WEB LAB</td>
+    <td class="web">WEB LAB</td>
+    <td class="web">WEB LAB</td>
+    <td class="vac">VALUE ADDED COURSE</td>
+</tr>
+
+<tr>
+    <td class="day">WED</td>
+    <td class="lin">LIN LAB</td>
+    <td class="lin">LIN LAB</td>
+    <td class="lin">LIN</td>
+    <td class="iot">IOT</td>
+    <td class="tam">TAM</td>
+    <td class="iot">IOT</td>
+    <td class="vac">VALUE ADDED COURSE</td>
+</tr>
+
+<tr>
+    <td class="day">THU</td>
+    <td class="os">OS</td>
+    <td class="lin">LIN</td>
+    <td class="iot">IOT</td>
+    <td class="lin">LIN</td>
+    <td class="eng">ENG</td>
+    <td class="tam">TAM</td>
+    <td class="vac">VALUE ADDED COURSE</td>
+</tr>
+
+<tr>
+    <td class="day">FRI</td>
+    <td class="eng">ENG</td>
+    <td class="os">OS</td>
+    <td class="tam">TAM</td>
+    <td class="lin">LIN</td>
+    <td class="iot">IOT</td>
+    <td class="tam">TAM</td>
+    <td class="vac">VALUE ADDED COURSE</td>
+</tr>
+
+</table>
+</div>
+
+<h2>SUBJECT DETAILS & FACULTY DETAILS</h2>
+
+<div class="subjects">
+
+<div class="subject s1">
+    <h3>01. Operating System (OS)</h3>
+    <p>Subject : Operating System</p>
+    <p>Faculty : Arunraj</p>
+</div>
+
+<div class="subject s2">
+    <h3>02. Tamil (TAM)</h3>
+    <p>Subject : Tamil</p>
+    <p>Faculty : Latha</p>
+</div>
+
+<div class="subject s3">
+    <h3>03. English (ENG)</h3>
+    <p>Subject : English</p>
+    <p>Faculty : Aruna Prasanthini</p>
+</div>
+
+<div class="subject s4">
+    <h3>04. Web (WEB)</h3>
+    <p>Subject : Web</p>
+    <p>Faculty : Jagatheesan</p>
+</div>
+
+<div class="subject s4">
+    <h3>05. Web Laboratory</h3>
+    <p>Subject : Web Lab</p>
+    <p>Faculty : Jagatheesan</p>
+</div>
+
+<div class="subject s5">
+    <h3>06. Linux Programming (LIN)</h3>
+    <p>Subject : Linux Programming</p>
+    <p>Faculty : Arunraj</p>
+</div>
+
+<div class="subject s5">
+    <h3>07. Linux Laboratory</h3>
+    <p>Subject : Linux Lab</p>
+    <p>Faculty : Arunraj</p>
+</div>
+
+<div class="subject s6">
+    <h3>08. Internet of Things (IOT)</h3>
+    <p>Subject : Internet of Things</p>
+    <p>Faculty : Abirami</p>
+</div>
+
+</div>
+
+<footer>
+    <h3>SASURIE COLLEGE OF ARTS AND SCIENCE</h3>
+    <p>II B.Sc INFORMATION TECHNOLOGY</p>
+    <p>ACADEMIC YEAR : 2025 - 2028</p>
+    <p><strong>CREATED BY : MR. M KRISHNAKUMAR</strong></p>
+</footer>
+
+</div>
+
+</body>
+</html>
